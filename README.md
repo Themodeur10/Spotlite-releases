@@ -1,4 +1,8 @@
 <p align="center">
+  <b>Français</b> &nbsp;|&nbsp; <a href="README.en.md">English</a>
+</p>
+
+<p align="center">
   <img src="images/banniere.png" alt="Spotlite, un client Spotify léger pour Windows">
 </p>
 
