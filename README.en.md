@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="images/banner-en.png" alt="Spotlite, a lightweight Spotify client for Windows">
+  <img src="images/en/banner.png" alt="Spotlite, a lightweight Spotify client for Windows">
 </p>
 
 <p align="center">
@@ -22,16 +22,14 @@ Spotlite is a lightweight Spotify app for Windows, with your library, playlists,
 - **Media keys** on your keyboard and headset, even when the window is minimized
 - **Smart shuffle**, which slips new finds into your playlists
 - **Synced lyrics** and access to music videos
+- **Six languages**: English, French, Spanish, German, Italian and Portuguese
 - **Automatic updates**
-
-> [!NOTE]
-> Spotlite's interface is in French only. This guide gives the French labels you will see, with their translation.
 
 | Home | Artist page |
 |---|---|
-| ![Home page with recently played music](images/accueil.png) | ![Artist page with popular tracks](images/artiste.png) |
+| ![Home page with recently played music](images/en/home.png) | ![Artist page with popular tracks](images/en/artist.png) |
 | **Search** | **Lyrics** |
-| ![Search results](images/recherche.png) | ![Lyrics that follow the music](images/paroles.png) |
+| ![Search results](images/en/search.png) | ![Lyrics that follow the music](images/en/lyrics.png) |
 
 <sub>Screenshots made with fictional artists and tracks.</sub>
 
@@ -52,11 +50,11 @@ The address must match **exactly**. Otherwise, signing in seems to work, but Spo
 
 ### 3. Sign in
 
-<img src="images/connexion.png" alt="Sign-in screen with the Continuer avec Spotify button" width="480">
+<img src="images/en/sign-in.png" alt="Sign-in screen with the Continue with Spotify button" width="480">
 
-1. Open Spotlite and click **Continuer avec Spotify** (Continue with Spotify).
+1. Open Spotlite and click **Continue with Spotify**.
 2. In your browser, sign in to Spotify and accept the access request.
-3. When the page says "C'est bon, vous pouvez revenir dans Spotlite" (All good, you can go back to Spotlite), you're done.
+3. When the page says "All set, you can go back to Spotlite", you're done.
 
 Spotlite then remembers your sign-in.
 
@@ -78,11 +76,11 @@ Spotify lets you add [five people](https://developer.spotify.com/personal/docume
 
 | Message or symptom | Solution |
 |---|---|
-| "Refusé par Spotify (Premium, utilisateur non autorisé…)"<br>Refused by Spotify | Check that your account was added with the right email address and that your Premium subscription is active. |
-| "Port 8898 occupé."<br>Port 8898 is in use | Another sign-in may be in progress. Close Spotlite, open it again and retry. |
-| "Délai de connexion dépassé."<br>Sign-in timed out | You have three minutes to finish signing in. Start again. |
-| "Autorisation manquante…"<br>Missing permission | Sign out from your profile menu with **Se déconnecter**, then sign in again. |
-| "Spotify limite les requêtes…"<br>Spotify is limiting requests | Wait for the time shown. This limit is shared by everyone who uses Spotlite. |
+| "Refused by Spotify (Premium, user not allowed…)" | Check that your account was added with the right email address and that your Premium subscription is active. |
+| "Port 8898 is in use." | Another sign-in may be in progress. Close Spotlite, open it again and retry. |
+| "The login timed out." | You have three minutes to finish signing in. Start again. |
+| "Missing permission…" | Choose **Log out** in your profile menu, then log in again. |
+| "Spotify is limiting requests…" | Wait for the time shown. This limit is shared by everyone who uses Spotlite. |
 | No playback in Spotlite | Check that [Microsoft Edge WebView2](https://developer.microsoft.com/microsoft-edge/webview2/) is installed. |
 | Windows blocks the app | Spotlite is not signed, so SmartScreen or Smart App Control may block it. |
 
@@ -100,9 +98,13 @@ Spotify lets you add [five people](https://developer.spotify.com/personal/docume
 | <kbd>Alt</kbd> + <kbd>←</kbd> / <kbd>→</kbd> or the mouse side buttons | Previous or next page |
 | <kbd>F11</kbd> | Full screen |
 
+## Language
+
+Spotlite follows the language of Windows, or uses English when it is not available. To choose another one, open **… > Settings > Language**, or click the language shown below the sign-in screen.
+
 ## Updates
 
-Spotlite looks for a new version when it opens, then every four hours. It downloads the update and installs it when you close the app. You can turn these updates off in **… > Paramètres** (Settings).
+Spotlite looks for a new version when it opens, then every four hours. It downloads the update and installs it when you close the app. You can turn these updates off in **… > Settings**.
 
 ## Privacy
 

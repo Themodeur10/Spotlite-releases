@@ -22,6 +22,7 @@ Spotlite est une application Spotify légère pour Windows, avec votre biblioth�
 - **Touches multimédia** du clavier et du casque, même quand la fenêtre est réduite
 - **Aléatoire intelligent**, qui glisse des découvertes dans vos playlists
 - **Paroles synchronisées** et accès aux clips
+- **Six langues** : français, anglais, espagnol, allemand, italien et portugais
 - **Mises à jour automatiques**
 
 | Accueil | Page d'artiste |
@@ -96,6 +97,10 @@ Spotify permet d'ajouter [cinq personnes](https://developer.spotify.com/personal
 | <kbd>Ctrl</kbd> + <kbd>K</kbd> ou <kbd>L</kbd> | Rechercher |
 | <kbd>Alt</kbd> + <kbd>←</kbd> / <kbd>→</kbd> ou boutons latéraux de la souris | Page précédente ou suivante |
 | <kbd>F11</kbd> | Plein écran |
+
+## Langue
+
+Spotlite suit la langue de Windows, ou l'anglais si elle n'est pas proposée. Pour en choisir une autre, ouvrez **… > Paramètres > Langue**, ou cliquez sur la langue affichée sous l'écran de connexion.
 
 ## Mises à jour
 
